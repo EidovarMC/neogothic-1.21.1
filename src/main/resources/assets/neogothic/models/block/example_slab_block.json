@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "neogothic:block/your_custom_texture",
+    "side": "neogothic:block/your_custom_texture",
+    "top": "neogothic:block/your_custom_texture"
+  }
+}

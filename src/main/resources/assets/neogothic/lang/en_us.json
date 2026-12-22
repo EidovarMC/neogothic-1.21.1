@@ -1,0 +1,14 @@
+{
+  "itemGroup.neogothic": "NeoGothic",
+  "block.neogothic.example_block": "Example Block",
+  "item.neogothic.example_item": "Example Item",
+  "block.neogothic.example_block2": "Example Block2",
+  "item.neogothic.example_item2": "Example Item2",
+  "block.neogothic.example_wall_block": "Example Wall",
+  "item.neogothic.example_wall_block": "Example Wall",
+  "block.neogothic.example_stairs_block": "Example Stairs",
+  "item.neogothic.example_stairs_block": "Example Stairs",
+  "block.neogothic.example_slab_block": "Example Slab",
+  "item.neogothic.example_slab_block": "Example Slab"
+
+}
